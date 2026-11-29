@@ -1,0 +1,39 @@
+{
+  "identifier": "cochwy-How_To_Plant_A_Tree_In_Cheyenne_Wyo.",
+  "title": "How To Plant A Tree In Cheyenne, Wyo.",
+  "date": "2014-06-12",
+  "season": 3,
+  "repo": "therealwindycity/cheyenne-archives-2014-2017",
+  "release_tag": "speaker-videos-2014-06-12-eyenne_Wyo",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2014-2017/releases/tag/speaker-videos-2014-06-12-eyenne_Wyo",
+  "archive_embed_url": "https://archive.org/embed/cochwy-How_To_Plant_A_Tree_In_Cheyenne_Wyo.",
+  "archive_stream_url": "https://archive.org/download/cochwy-How_To_Plant_A_Tree_In_Cheyenne_Wyo./How_To_Plant_A_Tree_In_Cheyenne_Wyo..mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_04",
+      "clips_count": 5,
+      "size_bytes": 26268823,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2014-2017/releases/download/speaker-videos-2014-06-12-eyenne_Wyo/Speaker_01_Voice_Cluster_04_05_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Voice_Cluster_02",
+      "clips_count": 7,
+      "size_bytes": 50530917,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2014-2017/releases/download/speaker-videos-2014-06-12-eyenne_Wyo/Speaker_02_Voice_Cluster_02_07_clips.zip"
+    },
+    {
+      "speaker": "Speaker_03_Voice_Cluster_01",
+      "clips_count": 7,
+      "size_bytes": 65914480,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2014-2017/releases/download/speaker-videos-2014-06-12-eyenne_Wyo/Speaker_03_Voice_Cluster_01_07_clips.zip"
+    },
+    {
+      "speaker": "Speaker_04_Voice_Cluster_03",
+      "clips_count": 5,
+      "size_bytes": 32415689,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2014-2017/releases/download/speaker-videos-2014-06-12-eyenne_Wyo/Speaker_04_Voice_Cluster_03_05_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 24
+}
